@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Francina Pichardo — UX Architect &amp; Developer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <div class="top-band" id="i18nTopBand">
+    BOTANICAL CLARITY · SPATIAL UX &amp; FULL-STACK ARCHITECTURE
+  </div>
+
+  <header class="topbar">
+    <a href="#top" class="seal" aria-label="Francina Pichardo">
+      <svg viewBox="0 0 100 100" class="seal-ring">
+        <defs>
+          <path id="sealPath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" />
+        </defs>
+        <text class="seal-text">
+          <textPath href="#sealPath">FRANCINA PICHARDO · UX DESIGN ·</textPath>
+        </text>
+      </svg>
+      <span class="seal-core">FP</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary sections">
+      <a href="#rooms" id="navRooms">ROOMS</a>
+      <a href="#about" id="navAbout">ABOUT ME</a>
+      <a href="#process" id="navProcess">UX NOTES</a>
+      <a href="#contact" id="navContact">CONTACT</a>
+      <a href="https://francinapichardo.github.io/francina-portfolio/" target="_blank" rel="noopener noreferrer">PORTFOLIO</a>
+      <a href="https://francinapichardo.github.io/atabey-coffee/" target="_blank" rel="noopener noreferrer">ATABEY</a>
+      <a href="https://github.com/Francinapichardo/atabey-coffee" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+    </nav>
+
+    <div class="controls">
+      <button id="langToggle" type="button" class="btn">EN / ES</button>
+      <button id="themeToggle" type="button" class="btn">LIGHT / DARK</button>
+      <button id="drawerOpen" type="button" class="btn btn-amber">INDEX</button>
+    </div>
+  </header>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>FRANCINA PICHARDO → UX ARCHITECTURE → SPATIAL FLOWS → ATABEY → PYTHON &amp; DJANGO → BEAUTIFUL SOUP →</span>
+      <span>FRANCINA PICHARDO → UX ARCHITECTURE → SPATIAL FLOWS → ATABEY → PYTHON &amp; DJANGO → BEAUTIFUL SOUP →</span>
+    </div>
+  </div>
+
+  <main class="hero-grid">
+    <section class="intro-col">
+      <p class="kicker" id="i18nKicker">UX ARCHITECT &amp; FULL-STACK DEVELOPER</p>
+      <h1 id="i18nHeroTitle">Calm, structured digital spaces built around people.</h1>
+      <p class="lead" id="i18nHeroLead">
+        I’m Francina Pichardo. My work bridges architectural spatial logic, thoughtful UX flows, and hands-on engineering so dense systems feel intuitive, grounded, and clear.
+      </p>
+
+      <article class="room-inspector" id="roomInspector">
+        <div class="inspector-top">
+          <span class="pill" id="inspectorBadge">01 · UX FLOWS &amp; PORTALS</span>
+          <span class="stack-label" id="inspectorStack">USER JOURNEYS · WIREFRAMES · PYTHON · DJANGO · SQL</span>
+        </div>
+        <h2 id="inspectorTitle">Full-Stack Property Portal UX</h2>
+        <p id="inspectorDesc">
+          Designed user pathways and spatial data views that simplify multi-step property discovery into a guided, low-friction experience.
+        </p>
+
+        <div class="mini-diagram" id="miniDiagram" aria-hidden="true">
+          <div class="diag-node"><span>01</span><small id="diagStep1">Dense Filters</small></div>
+          <div class="diag-arrow">→</div>
+          <div class="diag-node"><span>02</span><small id="diagStep2">Guided Flow</small></div>
+          <div class="diag-arrow">→</div>
+          <div class="diag-node is-highlight"><span>03</span><small id="diagStep3">Confident Pick</small></div>
+        </div>
+
+        <div class="inspector-foot">
+          <a id="inspectorLink" href="https://francinapichardo.github.io/francina-portfolio/" target="_blank" rel="noopener noreferrer" class="cta-link">
+            Explore full portfolio →
+          </a>
+          <span class="peek-tag" id="inspectorNote">ROOM 01 // ACTIVE PEEK</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="rooms-col" id="rooms" aria-label="Interactive portfolio rooms">
+      <div class="rooms-head">
+        <span id="i18nRoomsHead">SELECT OR HOVER A ROOM TO PEEK INSIDE</span>
+        <span>01 — 04</span>
+      </div>
+
+      <button class="room-card is-active" type="button">
+        <div class="room-left">
+          <span class="room-idx">01</span>
+          <div>
+            <strong>UX &amp; JOURNEY ARCHITECTURE</strong>
+            <p>Reducing friction in complex workflows</p>
+          </div>
+        </div>
+        <div class="visual-bars" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+      </button>
+
+      <button class="room-card" type="button">
+        <div class="room-left">
+          <span class="room-idx">02</span>
+          <div>
+            <strong>SPATIAL &amp; ARCHITECTURAL ROOTS</strong>
+            <p>AutoCAD, Revit &amp; structural layout thinking</p>
+          </div>
+        </div>
+        <div class="visual-bars" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+      </button>
+
+      <button class="room-card" type="button">
+        <div class="room-left">
+          <span class="room-idx">03</span>
+          <div>
+            <strong>ATABEY &amp; INTERACTIVE LAB</strong>
+            <p>Day/night UI, reveal cards &amp; Python pipelines</p>
+          </div>
+        </div>
+        <div class="visual-bars" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+      </button>
+
+      <button class="room-card" type="button">
+        <div class="room-left">
+          <span class="room-idx">04</span>
+          <div>
+            <strong>JOURNEY, LEADERSHIP &amp; CODE</strong>
+            <p>15+ mentored, Agile sprints &amp; full-stack craft</p>
+          </div>
+        </div>
+        <div class="visual-bars" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+      </button>
+    </section>
+  </main>
+
+  <section class="story-section" id="about" aria-label="About Francina Pichardo">
+    <div class="story-grid">
+      <div class="story-card visual-frame">
+        <span class="kicker" id="i18nAboutKicker">ABOUT FRANCINA</span>
+        <h2 id="i18nAboutQuote">“Good design is invisible. It's the bridge that transforms complex logic into a fluid, human experience.”</h2>
+        <p id="i18nAboutBio">
+          My background moves naturally between architectural drafting, UX flow design, and software development. Whether I’m shaping user journeys, building interactive front-end experiences like <a href="https://github.com/Francinapichardo/atabey-coffee" target="_blank" rel="noopener noreferrer">atabey-coffee</a>, or structuring back-end logic in Python, Django, and SQL, I focus on making complexity feel welcoming.
+        </p>
+        <div class="tag-row">
+          <span>UX Flows</span>
+          <span>Spatial Design</span>
+          <span>HTML · CSS · JS</span>
+          <span>Python · Django · SQL</span>
+          <span>Beautiful Soup</span>
+        </div>
+      </div>
+
+      <div class="story-card">
+        <span class="kicker" id="i18nMilestonesKicker">BACKGROUND &amp; MILESTONES</span>
+        <div class="milestone-list">
+          <div class="milestone">
+            <strong id="m1Title">UX &amp; Full-Stack Projects</strong>
+            <p id="m1Desc">Built property portal user flows, data pipelines, and interactive interfaces with clear hierarchy and responsive layouts.</p>
+          </div>
+          <div class="milestone">
+            <strong id="m2Title">Software Engineering Intern</strong>
+            <p id="m2Desc">Developed automated scraping helpers, parsed API responses, and partnered with teammates in daily Agile standups.</p>
+          </div>
+          <div class="milestone">
+            <strong id="m3Title">Team Leadership &amp; Mentorship</strong>
+            <p id="m3Desc">Coached and onboarded 15+ team members while organizing high-volume operations with calm precision.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="process-section" id="process" aria-label="UX process notes">
+    <div class="process-header">
+      <div>
+        <span class="kicker" id="i18nProcessKicker">UX PROCESS NOTES</span>
+        <h2 id="processTitle">Property Portal UX &amp; Guided Discovery</h2>
+      </div>
+      <div class="process-controls">
+        <div class="group">
+          <button class="chip is-active" data-project="portal" type="button">Property Portal</button>
+          <button class="chip" data-project="atabey" type="button">Atabey</button>
+          <button class="chip" data-project="scraper" type="button">Scraping Pipeline</button>
+        </div>
+        <div class="group">
+          <button class="stage-btn is-selected" data-step="problem" type="button">Challenge</button>
+          <button class="stage-btn" data-step="approach" type="button">UX Approach</button>
+          <button class="stage-btn" data-step="outcome" type="button">Result</button>
+        </div>
+      </div>
+    </div>
+    <div class="process-note-stage" id="processNoteStage">
+      <p class="process-body" id="processBody">
+        Users exploring property listings often face fragmented filters and heavy data tables that slow down decision-making.
+      </p>
+      <a class="note-link" id="processLink" href="https://francinapichardo.github.io/francina-portfolio/" target="_blank" rel="noopener noreferrer">
+        Explore full portfolio →
+      </a>
+    </div>
+  </section>
+
+  <section class="contact-section" id="contact" aria-label="Closing and contact">
+    <div class="contact-card">
+      <div>
+        <span class="kicker" id="i18nContactKicker">LET’S BUILD TOGETHER</span>
+        <h2 id="i18nContactTitle">Open to UX design, spatial product thinking, and full-stack collaboration.</h2>
+        <p id="i18nContactDesc">
+          Based in Orlando, FL—available for thoughtful UX roles, interactive front-end builds, and teams that care about clarity and craft.
+        </p>
+      </div>
+      <div class="contact-actions">
+        <a href="https://francinapichardo.github.io/francina-portfolio/" target="_blank" rel="noopener noreferrer" class="cta-link" id="i18nCtaPortfolio">Explore Full Portfolio →</a>
+        <a href="https://francinapichardo.github.io/atabey-coffee/" target="_blank" rel="noopener noreferrer" class="secondary-pill" id="i18nCtaAtabey">Atabey Experience ↗</a>
+        <a href="https://github.com/Francinapichardo/atabey-coffee" target="_blank" rel="noopener noreferrer" class="secondary-pill" id="i18nCtaGithub">GitHub Profile ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>FRANCINA PICHARDO — UX ARCHITECT &amp; DEVELOPER</span>
+    <div class="footer-links">
+      <a href="https://francinapichardo.github.io/francina-portfolio/" target="_blank" rel="noopener noreferrer">PORTFOLIO</a>
+      <a href="https://francinapichardo.github.io/atabey-coffee/" target="_blank" rel="noopener noreferrer">ATABEY</a>
+      <a href="https://github.com/Francinapichardo/atabey-coffee" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+    </div>
+  </footer>
+
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <span id="i18nDrawerTitle">PORTFOLIO INDEX</span>
+      <button id="drawerClose" type="button" class="btn">CLOSE ✕</button>
+    </div>
+    <div class="drawer-nav">
+      <a href="#top" class="drawer-item" id="dLinkTop">Top &amp; Interactive Rooms</a>
+      <a href="#about" class="drawer-item" id="dLinkAbout">About Francina</a>
+      <a href="#process" class="drawer-item" id="dLinkProcess">UX Process Notes</a>
+      <a href="#contact" class="drawer-item" id="dLinkContact">Contact &amp; Closing</a>
+      <a href="https://francinapichardo.github.io/francina-portfolio/" target="_blank" rel="noopener noreferrer">Full Portfolio →</a>
+      <a href="https://francinapichardo.github.io/atabey-coffee/" target="_blank" rel="noopener noreferrer">Atabey Live ↗</a>
+      <a href="https://github.com/Francinapichardo/atabey-coffee" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
+    </div>
+  </aside>
+  <div class="backdrop" id="backdrop" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
